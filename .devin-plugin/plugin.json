@@ -1,0 +1,23 @@
+{
+  "name": "soundcheck",
+  "displayName": "Soundcheck Live",
+  "description": "Staff gigs, send crew shift offers, build run of show, ingest advances, and settle pay from your Soundcheck Live org",
+  "shortDescription": "Staff live events and crew",
+  "setup": {
+    "notice": "A Soundcheck Live organization account is required for member tools. The public event directory works without an account."
+  },
+  "homepage": "https://soundchecklive.io",
+  "repository": "https://github.com/soundchecklive/soundcheck-plugin",
+  "logo": "assets/logo.png",
+  "keywords": [
+    "Productivity"
+  ],
+  "mcpServers": {
+    "soundcheck": {
+      "url": "https://mcp.soundchecklive.io/mcp"
+    },
+    "soundcheck-public": {
+      "url": "https://mcp.soundchecklive.io/public/mcp"
+    }
+  }
+}

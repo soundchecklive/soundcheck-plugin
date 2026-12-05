@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "soundcheck",
+  "displayName": "Soundcheck Live",
+  "version": "0.5.0",
+  "description": "Staff live events from Antigravity: gigs, crew offers, run of show, ingest, and gated settle via Soundcheck Live OAuth MCP (249 tools), plus a no-login public event directory.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "List my Soundcheck organizations and show upcoming events for the first one",
+    "Staff Friday's show — FOH, two A2s, and our usual opener set",
+    "Find DJs and sound companies in Austin for a 150-guest wedding, and give a ballpark budget"
+  ],
+  "author": {
+    "name": "Soundcheck Live, Inc.",
+    "email": "info@soundchecklive.io",
+    "url": "https://soundchecklive.io"
+  },
+  "homepage": "https://soundchecklive.io",
+  "repository": "https://github.com/soundchecklive/soundcheck-plugin",
+  "license": "MIT",
+  "keywords": [
+    "soundcheck",
+    "soundcheck live",
+    "live event staffing",
+    "crew scheduling",
+    "run of show",
+    "live events mcp"
+  ]
+}

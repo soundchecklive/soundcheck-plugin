@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "soundcheck": {
+      "url": "https://mcp.soundchecklive.io/mcp"
+    },
+    "soundcheck-public": {
+      "url": "https://mcp.soundchecklive.io/public/mcp"
+    }
+  }
+}
