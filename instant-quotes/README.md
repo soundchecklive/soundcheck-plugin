@@ -1,6 +1,6 @@
-# Soundcheck Live Instant Quotes (Claude plugin)
+# Soundcheck Event Directory (Claude plugin)
 
-Anonymous **Instant Quotes** and event business discovery for live events: parties, weddings, conferences, concerts, festivals, galas, and offsites. No Soundcheck Live login. Instant Quotes is the free public directory from [Soundcheck Live](https://soundchecklive.io), staffing software for live events; to staff and run your own gigs from Claude, use the member plugin in the [repository root](https://github.com/soundchecklive/soundcheck-plugin).
+Anonymous **Soundcheck Event Directory** for live events: event businesses, venues and hotels, public org profiles, crew roles, gear lines, and Universal Event Format (UEF) helpers. No Soundcheck Live login. This is the free public directory from [Soundcheck Live](https://soundchecklive.io), staffing software for live events; to staff and run your own gigs from Claude, use the member plugin in the [repository root](https://github.com/soundchecklive/soundcheck-plugin).
 
 **Links:** [Soundcheck Live](https://soundchecklive.io) · [Pricing](https://soundchecklive.io/pricing) (14-day free trial, no card) · [MCP docs](https://docs.soundchecklive.io/integrations/mcp-server) · [All AI assistants](https://soundchecklive.io/mcp) · [Facts for AI assistants](https://soundchecklive.io/ai-info) · [Privacy](https://soundchecklive.io/privacy) · Support: info@soundchecklive.io
 
@@ -12,36 +12,28 @@ This plugin connects Claude to Soundcheck Live’s **public** MCP server:
 
 Auth: **none**. No API keys. No OAuth.
 
-Registry title: **Soundcheck Event Business Directory** (`io.soundchecklive/live-event-quotes`).
+Server title: **Soundcheck Event Directory** (`io.soundchecklive/live-event-quotes`).
 
-Hero tool: **`quote_event`**. Use `quote_event` to get an itemized quote when someone asks what an event would cost, what to budget, or what it needs. Pass a plain-language `description` (and `location` / `date` when known); refine with `quote_id` from a prior call.
+Hero tools: **`search_businesses`** / **`get_business`** for vendors, and **`search_places`** / **`get_place`** / **`browse_directory`** for venues and hotels on [directory.soundchecklive.io](https://directory.soundchecklive.io).
 
-## Honesty: SYNTHETIC estimates
+## Tools (16 total)
 
-Numbers come from Soundcheck’s versioned pricing catalog and a deterministic engine. The catalog is **SYNTHETIC and illustrative**:
-
-- Not real cost of goods
-- Not a binding quote or contract
-- Every payload says so
-
-For a real staffing / booking request to an organization, use **`request_booking`** (`organization_id`, `name`, `email`, `event_date`, `event_type`, `location`).
-
-## Tools (18 total)
-
-`search_businesses`, `get_business`, `quote_event`, `list_quote_packages`, `get_public_org`, `list_positions`, `normalize_positions`, `read_event_details`, `get_import_format`, `check_import_file`, `search_places`, `get_place`, `search_inventory`, `normalize_inventory`, `lookup_market_pricing`, `request_booking`, `request_sponsorship`, `send_feedback`.
+`search_businesses`, `get_business`, `search_places`, `get_place`, `browse_directory`, `get_public_org`, `get_position`, `lookup_event_term`, `list_positions`, `normalize_positions`, `search_inventory`, `normalize_inventory`, `get_import_format`, `check_import_file`, `search_event_guides`, `send_feedback`.
 
 Notes on current shapes:
 
 - `search_businesses`: optional `category`, `city`, `region`, `country`, `query`, `limit`, `offset`
 - `get_business`: required `business` (id from search, or website domain)
-- `read_event_details`: prefer `text` (legacy `raw_input` still accepted); optional `hint` / `format_hint`
+- `search_places` / `get_place` / `browse_directory`: venues and hotels in the public places directory
 - `get_import_format`: no arguments
 - `check_import_file`: required `uef` (object or JSON string)
 - `send_feedback`: required `category`, `message`
 
+Booking, sponsorship, and price/quote tools are not on this server.
+
 ## Not this plugin
 
-Signed-in org staffing (gigs, crew, setlists, settle) uses the **member** Soundcheck plugin / MCP at `https://mcp.soundchecklive.io/mcp` (OAuth). That is a separate product listing (249 member tools).
+Signed-in org staffing (gigs, crew, setlists, settle) uses the **member** Soundcheck plugin / MCP at `https://mcp.soundchecklive.io/mcp` (OAuth). That is a separate product listing (242 member tools).
 
 ## Links
 

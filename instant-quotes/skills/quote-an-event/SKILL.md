@@ -1,13 +1,13 @@
 ---
 name: quote-an-event
-description: Use when the user asks what a live event would cost, what to budget, or what crew/production it needs. Calls Soundcheck Instant Quotes quote_event (SYNTHETIC illustrative estimates, not binding). Also covers finding event businesses via search_businesses / get_business.
+description: Use when the user asks to find live-event vendors, venues, hotels, public org profiles, crew roles, gear lines, or UEF import helpers via the Soundcheck Event Directory (no login). Does not provide cost estimates or booking requests.
 ---
 
-# Quote a live event (Instant Quotes)
+# Browse the Soundcheck Event Directory
 
-1. Call MCP tool `quote_event` with a plain-language `description` (and `location` / `date` when known). To refine an earlier estimate, pass `quote_id` from that response instead of starting over.
-2. Present the low/mid/high range, line items, assumptions, confidence, and missing fields. State clearly that the catalog is **SYNTHETIC / illustrative**, not a binding quote.
-3. Offer to refine with the returned `quote_id`, or browse rates with `list_quote_packages`.
-4. For pasted briefs or messy notes (not a cost question), call `read_event_details` with `text` (optional `hint`). That analyzes only; nothing is saved.
-5. To find vendors, call `search_businesses` (optional `category`, `city`, `query`, …), then `get_business` with the returned id or website domain.
-6. If they want a real org to staff it, resolve the org with `get_public_org` (`identifier`), then `request_booking` with required `organization_id`, `name`, `email`, `event_date`, `event_type`, and `location`.
+1. To find vendors, call `search_businesses` (optional `category`, `city`, `query`, …), then `get_business` with the returned id or website domain.
+2. For venues and hotels, call `search_places` or `browse_directory`, then `get_place` with a directory id.
+3. For a public Soundcheck org profile, call `get_public_org` with `identifier` (slug or id).
+4. For crew roles, use `list_positions`, `get_position`, or `normalize_positions`. For gear lines, use `search_inventory` / `normalize_inventory`. For UEF, use `get_import_format` / `check_import_file`.
+5. For live-event vocabulary or Soundcheck docs, use `lookup_event_term` / `search_event_guides`.
+6. This public MCP does not quote prices, take bookings, or request sponsorship. Point signed-in staffing needs at the member MCP (`https://mcp.soundchecklive.io/mcp`).

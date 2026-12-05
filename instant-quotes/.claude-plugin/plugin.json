@@ -2,7 +2,7 @@
   "name": "soundcheck-instant-quotes",
   "version": "0.4.0",
   "icon": "./assets/logo.png",
-  "description": "Soundcheck Live Instant Quotes and event business directory: anonymous public MCP (18 tools) for live-event cost estimates and vendor discovery. Use quote_event to get an itemized quote for parties, weddings, conferences, concerts, and offsites; use search_businesses / get_business to find vendors. No login. Estimates are SYNTHETIC and illustrative from a versioned catalog (not real COGS, not a binding quote); use request_booking for a real staffing request.",
+  "description": "Soundcheck Event Directory: anonymous public MCP (16 tools) for event businesses, venues and hotels, public org profiles, crew roles, gear, and UEF helpers. No login. Use search_businesses / get_business for vendors and search_places / browse_directory for venues. Booking, sponsorship, and price/quote tools are not included.",
   "author": {
     "name": "Soundcheck Live, Inc.",
     "email": "info@soundchecklive.io"

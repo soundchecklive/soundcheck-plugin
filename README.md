@@ -48,7 +48,7 @@ Domains: `soundchecklive.io`, `mcp.soundchecklive.io`, `accounts.soundchecklive.
 
 **Sample test task — `/mcp` (member):** sign in when prompted, then ask: *"List my Soundcheck organizations and show upcoming events for the first one."* (expects `get_me` → `list_events`; organizations come from `get_me`).
 
-**Sample test task — `/public/mcp` (no login):** ask: *"Find DJs and sound companies in Austin for a 150-guest wedding, and give a ballpark budget."* (expects `search_businesses`, then `quote_event` with a SYNTHETIC illustrative range; directory coverage varies by city and category).
+**Sample test task — `/public/mcp` (no login):** ask: *"Find DJs and sound companies in Austin for a 150-guest wedding."* (expects `search_businesses` / `get_business`; directory coverage varies by city and category).
 
 ## Reviewer notes
 
@@ -60,8 +60,8 @@ See [MCP server docs](https://docs.soundchecklive.io/integrations/mcp-server) an
 
 | Piece | Role |
 | --- | --- |
-| MCP `soundcheck` | Member MCP: **249 tools** for events, crew, setlists, ingest, messaging, imports |
-| MCP `soundcheck-public` | Public MCP: **18 tools**: live event directory (event businesses, venues and hotels, public org profiles), standard event data (crew roles, gear, UEF files), market pricing and illustrative estimates. See `instant-quotes/` |
+| MCP `soundcheck` | Member MCP: **242 tools** for events, crew, setlists, ingest, messaging, imports |
+| MCP `soundcheck-public` | Public MCP: **16 tools** — **Soundcheck Event Directory** (event businesses, venues and hotels, public org profiles, crew roles, gear, UEF files, event guides). See `instant-quotes/` |
 | Skill `staff-a-live-event` | Put shifts on a gig, attach crew, send offers after you approve, message crew |
 | Skill `build-run-of-show` | Key times, timed segments and the setlist for a gig |
 | Skill `ingest-a-gig` | Advance sheets, contracts, riders and spreadsheets → preview → gated commit |
@@ -124,7 +124,7 @@ This repository packages plugins for Anthropic’s Claude Plugins directory:
 | `soundcheck/` (`.claude-plugin/`, name `soundcheck-live`, display name Soundcheck Live: Live Event Ops) | **Soundcheck Live** member staffing / ops (same content as the repository root plugin) | `https://mcp.soundchecklive.io/mcp` | OAuth |
 | `instant-quotes/` (plugin name `soundcheck-instant-quotes`) | **Soundcheck Live public event directory** | `https://mcp.soundchecklive.io/public/mcp` | None |
 
-The public plugin's `quote_event` estimates are **SYNTHETIC / illustrative**, not binding. Member Soundcheck is signed-in org ops — a different product.
+The public plugin is the no-login **Soundcheck Event Directory**. Member Soundcheck is signed-in org ops — a different product.
 
 The Claude directory member listing is locked to the **repository root**, so the member plugin files (`.claude-plugin/`, `.mcp.json`, `skills/`, README, LICENSE, icon) live here alongside JSON marketplace/registry manifests (allowed types for non-verified orgs).
 

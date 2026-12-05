@@ -1,8 +1,8 @@
 {
   "name": "soundcheck-instant-quotes",
-  "displayName": "Soundcheck Live Instant Quotes",
+  "displayName": "Soundcheck Event Directory",
   "version": "0.4.0",
-  "description": "Soundcheck Live Instant Quotes and event business directory for Cursor and Grok Bot: anonymous public MCP (18 tools) for live-event cost estimates and vendor discovery. No login. Estimates are SYNTHETIC and illustrative, not a binding quote.",
+  "description": "Soundcheck Event Directory for Cursor and Grok Bot: anonymous public MCP (16 tools) for event businesses, venues and hotels, public org profiles, crew roles, gear, and UEF helpers. No login. Booking, sponsorship, and price/quote tools are not included.",
   "author": {
     "name": "Soundcheck Live, Inc.",
     "email": "info@soundchecklive.io"
