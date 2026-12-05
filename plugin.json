@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "soundcheck",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Soundcheck Live member MCP for staffing live events (OAuth, no API keys): gigs, crew, setlists, call lists, ingest, and gated settle. Includes a secondary no-login public event directory MCP.",
   "author": {
     "name": "Soundcheck Live, Inc.",

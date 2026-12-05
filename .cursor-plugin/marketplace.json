@@ -5,19 +5,19 @@
     "email": "info@soundchecklive.io"
   },
   "metadata": {
-    "description": "Soundcheck Live plugins for live events: member ops MCP (249 tools) and the public event directory and Instant Quotes (18 tools). https://soundchecklive.io",
-    "version": "0.5.0"
+    "description": "Soundcheck Live plugins for live events: member ops MCP (242 tools) and the public Soundcheck Event Directory (16 tools). https://soundchecklive.io",
+    "version": "0.5.1"
   },
   "plugins": [
     {
       "name": "soundcheck",
       "source": ".",
-      "description": "Soundcheck Live member MCP for live-event staffing and ops (OAuth, 249 tools)."
+      "description": "Soundcheck Live member MCP for live-event staffing and ops (OAuth, 242 tools)."
     },
     {
       "name": "soundcheck-instant-quotes",
       "source": "instant-quotes",
-      "description": "Soundcheck Live Instant Quotes and event business directory: anonymous public MCP (18 tools, no login)."
+      "description": "Soundcheck Event Directory: anonymous public MCP (16 tools, no login)."
     }
   ]
 }
