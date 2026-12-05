@@ -14,6 +14,9 @@ Smithery: https://smithery.ai/servers/steven-pd2q/soundcheck
 
 ## Install
 
+Using Cline or another agent? See [llms-install.md](llms-install.md).
+
+
 **Cursor Marketplace (when listed)** — install **Soundcheck Live** from the Cursor Marketplace, then connect the MCP server with OAuth when prompted.
 
 **Local test (before / without Marketplace listing)**
