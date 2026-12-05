@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Soundcheck Live plugins for live events: member ops MCP (249 tools) and the public event directory and Instant Quotes (18 tools). https://soundchecklive.io",
-    "version": "0.4.1"
+    "version": "0.5.0"
   },
   "plugins": [
     {

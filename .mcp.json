@@ -1,11 +1,12 @@
 {
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
   "mcpServers": {
     "soundcheck": {
-      "type": "http",
+      "type": "streamable-http",
       "url": "https://mcp.soundchecklive.io/mcp"
     },
     "soundcheck-public": {
-      "type": "http",
+      "type": "streamable-http",
       "url": "https://mcp.soundchecklive.io/public/mcp"
     }
   }
